@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Cabina Telefónica - Historia de Miedo</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Estilos personalizados -->
+  <style>
+    body {
+      background-color: #0d1117;
+      color: #e6e6e6;
+      font-family: 'Open Sans', sans-serif;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: linear-gradient(to right, #111, #2b2b2b);
+      padding: 80px 0;
+      text-align: center;
+      color: #ff3c3c;
+      font-family: 'Creepster', cursive;
+      letter-spacing: 2px;
+      text-shadow: 0 0 10px red;
+    }
+    section {
+      padding: 60px 20px;
+    }
+    h2 {
+      color: #ff3c3c;
+      font-family: 'Creepster', cursive;
+      text-shadow: 0 0 10px #ff0000;
+    }
+    .container {
+      max-width: 900px;
+    }
+    .divider {
+      width: 100px;
+      height: 3px;
+      background-color: #ff3c3c;
+      margin: 20px auto;
+      border-radius: 2px;
+    }
+    footer {
+      background: #111;
+      color: #777;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>📞 La Cabina Telefónica</h1>
+    <p>Una historia de miedo ambientada en los años 90</p>
+  </header>
+
+  <section id="historia">
+    <div class="container text-center">
+      <h2>Historia</h2>
+      <div class="divider"></div>
+      <p>Era 1997. En un pequeño pueblo rodeado de montañas, la vida era tranquila: niños jugando canicas en la vereda, jóvenes grabando casetes con sus canciones favoritas, y familias reuniéndose frente al televisor de tubo cada noche. Pero había un lugar que nadie quería usar: la cabina telefónica roja que estaba en la plaza central.</p>
+    </div>
+  </section>
+
+  <section id="origenes" class="bg-dark">
+    <div class="container text-center">
+      <h2>Orígenes</h2>
+      <div class="divider"></div>
+      <p>La cabina había sido instalada en los años 70, con un teléfono de disco pesado y un auricular frío como el hielo. Aunque estaba en perfecto estado, para mediados de los 90 casi nadie entraba ahí. La razón era la leyenda urbana que se contaba en voz baja: decían que si marcabas cualquier número al azar justo a medianoche, siempre respondería la misma voz.</p>
+    </div>
+  </section>
+
+  <section id="llamada">
+    <div class="container text-center">
+      <h2>La Llamada</h2>
+      <div class="divider"></div>
+      <p>Una noche, un joven llamado Andrés se atrevió a comprobar la historia. Armado con una linterna y su walkman, llegó a la plaza con dos amigos. Cuando el reloj de la iglesia marcó las 12 en punto, Andrés entró a la cabina y levantó el auricular. Después de tres timbrazos, una voz infantil contestó: “Hola, Andrés… ya sé quién eres.”</p>
+    </div>
+  </section>
+
+  <section id="desaparicion" class="bg-dark">
+    <div class="container text-center">
+      <h2>Desaparición</h2>
+      <div class="divider"></div>
+      <p>De golpe, la luz de la plaza se apagó. Sus amigos corrieron aterrados. Cuando la electricidad volvió, la cabina estaba vacía. El auricular colgaba, balanceándose suavemente. Andrés había desaparecido. Días después, sus padres encontraron un teléfono negro colgado en la pared de su casa. No estaba conectado a nada, pero cada noche a las 12 en punto, sonaba.</p>
+    </div>
+  </section>
+
+  <section id="leyenda">
+    <div class="container text-center">
+      <h2>La Leyenda Continúa</h2>
+      <div class="divider"></div>
+      <p>Con el tiempo, más jóvenes intentaron probar la leyenda. Algunos desaparecieron. Otros aseguraron escuchar su propio nombre susurrado desde el auricular, aunque nunca lo dijeran. Y cada vez que alguien era “elegido”, aparecía otro teléfono negro en su hogar. Hoy, la cabina sigue allí, oxidada y olvidada. Pero si pasas de noche, algunos dicen que puedes ver el auricular moviéndose solo… como invitándote a contestar.</p>
+    </div>
+  </section>
+
+  <!-- Chatbot incorporado (NO MODIFICAR) -->
+  <link rel="stylesheet" href="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/themes/df-messenger-default.css">
+  <script src="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/df-messenger.js"></script>
+  <df-messenger
+    project-id="striking-audio-473714-e5"
+    agent-id="ed1981f5-2473-43f9-9894-71a09f15a51a"
+    language-code="en"
+    max-query-length="-1">
+    <df-messenger-chat-bubble chat-title="AgenteKevin">
+    </df-messenger-chat-bubble>
+  </df-messenger>
+  <style>
+    df-messenger {
+      z-index: 999;
+      position: fixed;
+      --df-messenger-font-color: #000;
+      --df-messenger-font-family: Google Sans;
+      --df-messenger-chat-background: #f3f6fc;
+      --df-messenger-message-user-background: #d3e3fd;
+      --df-messenger-message-bot-background: #fff;
+      bottom: 16px;
+      right: 16px;
+    }
+  </style>
+
+  <footer>
+    <p>© 2025 - Proyecto Chatbot de Miedo | Desarrollado por Kevin Cepeda</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
